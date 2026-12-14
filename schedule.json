@@ -1,34 +1,37 @@
 [
   {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "product": "بخاخ الفم",
     "video": "https://raw.githubusercontent.com/baboumohamedlemin-dot/aura-media/main/AURA_Reel_Bakhakh.mp4",
     "caption": "عندك مناسبة، ولا اجتماع مهم؟ 😬\nلا تخلي رائحة الفم تفسد اللحظة.\n\nبخاخ AURA للفم:\n✅ نَفَس منعش حتى 12 ساعة\n✅ بدون كحول\n✅ صغير يدخل في جيبك\n\nمتوفر في كل الصيدليات 🇲🇷\n#AURA #صحة_الفم #موريتانيا #نواكشوط\n\n👇 قول لنا في التعليقات: منين تحتاجه أكثر؟ في الشغل ولا في العراس؟",
-    "posted": false,
-    "post_id": null
+    "posted": true,
+    "post_id": "1352766257912316_122131683771459268"
   },
   {
-    "date": "2026-12-17",
+    "date": "on-hold",
     "product": "المعجون",
     "video": "https://raw.githubusercontent.com/baboumohamedlemin-dot/aura-media/main/AURA_Reel_Maajoun.mp4",
     "caption": "تشرب الماء البارد وتحس بألم؟ 🥶 ولثتك تنزف عند التفريش؟\n\nمعجون AURA للثة الحساسة يساعد على تقليل مشاكل اللثة ويهدّئ الأسنان الحساسة.\n\nمتوفر في كل الصيدليات 🇲🇷\n#AURA #صحة_الفم #موريتانيا #نواكشوط\n\n👇 عندك حساسية من البارد ولا من الحلو؟",
     "posted": false,
-    "post_id": null
+    "post_id": null,
+    "planned_date": "2026-12-17"
   },
   {
-    "date": "2026-12-19",
+    "date": "on-hold",
     "product": "منظف اللسان",
     "video": "https://raw.githubusercontent.com/baboumohamedlemin-dot/aura-media/main/AURA_Reel_Lisan.mp4",
     "caption": "تنظف أسنانك والرائحة باقية؟ 🤔 السبب غالباً في اللسان!\n\nمنظف اللسان AURA، دقيقة واحدة كل صباح.\n\nمتوفر في كل الصيدليات 🇲🇷\n#AURA #صحة_الفم #موريتانيا #نواكشوط\n\n👇 منشن واحد لازم يشوف هذا الفيديو 😂",
     "posted": false,
-    "post_id": null
+    "post_id": null,
+    "planned_date": "2026-12-19"
   },
   {
-    "date": "2026-12-21",
+    "date": "on-hold",
     "product": "فرش ما بين الأسنان",
     "video": "https://raw.githubusercontent.com/baboumohamedlemin-dot/aura-media/main/AURA_Reel_Fursh.mp4",
     "caption": "الفرشاة العادية ما توصل هنا 👀\n\nفرش AURA بشكل L تنظف ما بين الأسنان بسهولة.\n\nمتوفر في كل الصيدليات 🇲🇷\n#AURA #صحة_الفم #موريتانيا #نواكشوط\n\n👇 تستعمل شي بين أسنانك ولا لا؟",
     "posted": false,
-    "post_id": null
+    "post_id": null,
+    "planned_date": "2026-12-21"
   }
 ]
